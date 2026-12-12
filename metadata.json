@@ -1,0 +1,6 @@
+{
+  "name": "Kronos Transmisiones — Ingeniería en Cajas Automáticas",
+  "description": "Laboratorio de alta ingeniería en diagnóstico mecatrónico, mantenimiento y reparación de transmisiones automáticas en Pereira, Risaralda.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
