@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
-import { SHIFT_POSITIONS, type ShiftPosition } from '../data/transmissionData';
+import { assetUrl, SHIFT_POSITIONS, type ShiftPosition } from '../data/transmissionData';
 import { GearReveal } from './GearReveal';
 import { MediaFrame } from './MediaFrame';
 
@@ -21,7 +21,7 @@ export function UsageAndTechSection() {
             <div className="lg:col-span-5">
               <div className="h-full overflow-hidden rounded-xl border border-white/[0.08] bg-[#121215]">
                 <MediaFrame
-                  src="/src/assets/images/luxury_cockpit_shifter_1797044118189.jpg"
+                  src={assetUrl('src/assets/images/luxury_cockpit_shifter_1797044118189.jpg')}
                   alt="Palanca selectora automática en cuero negro con iluminación roja"
                   aspectClass="aspect-[4/3] lg:aspect-auto lg:h-full"
                   title="Selector P-R-N-D-S"

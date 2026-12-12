@@ -1,6 +1,6 @@
 import { ArrowDownRight, MessageCircle } from 'lucide-react';
 import { motion, useReducedMotion, useScroll, useTransform } from 'motion/react';
-import { buildWhatsAppUrl, HERO_STATS, WHATSAPP_DISPLAY } from '../data/transmissionData';
+import { assetUrl, buildWhatsAppUrl, HERO_STATS, WHATSAPP_DISPLAY } from '../data/transmissionData';
 import { MediaFrame } from './MediaFrame';
 
 interface HeroSectionProps {
@@ -68,7 +68,7 @@ export function HeroSection({ onExploreGallery }: HeroSectionProps) {
               className="relative h-full min-h-[260px] overflow-hidden rounded-xl border border-white/[0.08] bg-[#121215]"
             >
               <MediaFrame
-                src="/src/assets/images/kronos_lab_cutaway_1797044508227.jpg"
+                src={assetUrl('src/assets/images/kronos_lab_cutaway_1797044508227.jpg')}
                 alt="Kronos Lab Ingeniería en Cajas Automáticas — corte 3D de transmisión automática"
                 aspectClass="aspect-[16/9] lg:aspect-auto lg:h-full"
                 title="Kronos Lab"

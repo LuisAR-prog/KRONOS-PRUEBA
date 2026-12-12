@@ -1,6 +1,12 @@
 export const WHATSAPP_NUMBER = '573107130806';
 export const WHATSAPP_DISPLAY = '310 713 0806';
 
+export function assetUrl(relativePath: string): string {
+  const base = import.meta.env.BASE_URL || '/';
+  const normalizedBase = base.endsWith('/') ? base : `${base}/`;
+  return `${normalizedBase}${relativePath.replace(/^\//, '')}`;
+}
+
 export function buildWhatsAppUrl(message: string): string {
   return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
 }
@@ -52,7 +58,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Anatomía de Transmisión Automática Kronos Lab',
     caption:
       'Toque los puntos activos sobre la transmisión para explorar los módulos críticos que calibramos en laboratorio.',
-    src: '/src/assets/images/kronos_lab_cutaway_1797044508227.jpg',
+    src: assetUrl('src/assets/images/kronos_lab_cutaway_1797044508227.jpg'),
     alt: 'Corte transversal 3D de caja automática Kronos Lab con detalles metálicos y rojo carmesí',
     hotspots: [
       {
@@ -87,7 +93,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Identidad Kronos Lab',
     caption:
       'Ingeniería en cajas automáticas enfocada en precisión mecánica, limpieza de laboratorio y trazabilidad.',
-    src: '/src/assets/images/kronos_lab_emblem_1797044507185.jpg',
+    src: assetUrl('src/assets/images/kronos_lab_emblem_1797044507185.jpg'),
     alt: 'Emblema metálico y rojo de engranaje planetario Kronos Lab Ingeniería en Cajas Automáticas',
   },
   {
@@ -96,7 +102,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Estación de Pruebas Hidráulicas',
     caption:
       'Sala limpia equipada para simular presión, flujo y temperatura real antes de instalar en el vehículo.',
-    src: '/src/assets/images/lab_mechatronics_bench_1797044117513.jpg',
+    src: assetUrl('src/assets/images/lab_mechatronics_bench_1797044117513.jpg'),
     alt: 'Laboratorio limpio Kronos Lab con banco hidráulico en negro mate y rojo',
   },
   {
@@ -105,7 +111,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Desarme y Calibración de Solenoides',
     caption:
       'Inspección simétrica de válvulas reguladoras, bobinas y conductos hidráulicos bajo estándar OEM.',
-    src: '/src/assets/images/torque_converter_craft_1797044117584.jpg',
+    src: assetUrl('src/assets/images/torque_converter_craft_1797044117584.jpg'),
     alt: 'Componentes de cuerpo de válvulas, solenoides y convertidor sobre mesa de carbono negro',
   },
   {
@@ -114,7 +120,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Precisión en Acero y Fricción',
     caption:
       'Reconstrucción integral con discos de fricción originales y sellos térmicos para exigencia en montaña.',
-    src: '/src/assets/images/hero_gearbox_luxury_1797044116656.jpg',
+    src: assetUrl('src/assets/images/hero_gearbox_luxury_1797044116656.jpg'),
     alt: 'Engranajes planetarios en acero cepillado sobre fondo negro mate con luz roja lateral',
   },
   {
@@ -123,7 +129,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Atención Directa en Pereira, Risaralda',
     caption:
       'Cobertura metropolitana y Eje Cafetero con asesoría directa por WhatsApp al +57 310 713 0806.',
-    src: '/src/assets/images/kronos_lab_card_1797044507597.jpg',
+    src: assetUrl('src/assets/images/kronos_lab_card_1797044507597.jpg'),
     alt: 'Tarjeta corporativa negra y roja de Kronos Lab en Pereira Colombia',
   },
 ];
